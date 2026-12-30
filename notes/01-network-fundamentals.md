@@ -4,12 +4,15 @@
 
 ## 1.1 - What is a Network
 ### Key points
+- A basic network is just two machines connected together and sharing resources and information.
+- Main purpose of a Network is to share resources.
 
 ### In my own words
+- A Network is a system of interconnected computers and devices that communicate with one another.
+- Networks can be categorized by size and structure.
 
 ### Where I've seen this at work
-
-### Still confused about
+- On-prem server room / workspaces when connecting laptops to the network.
 
 ## 1.2 - Devices on a Network
 ### Key points
